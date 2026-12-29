@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#131314">
+  <meta name="description" content="Strawmile Villanueva - graphic designer, photographer, and developer portfolio.">
+  <title>Strawmile Villanueva — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <div class="grid-floor" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main id="landingPage" class="landing-page">
+    <section class="hero" aria-labelledby="heroTitle">
+      <p class="hello">HELLO, I'M</p>
+      <h1 id="heroTitle">Strawmile <span>Villanueva</span></h1>
+      <p class="role">Creative Designer. Photographer. Developer.</p>
+      <p class="intro">A Computer Science graduate with a passion for visual storytelling, digital creativity, and technology. I bring together design, photography, and programming to create meaningful digital experiences.</p>
+
+      <div class="contact-links" aria-label="Contact links">
+        <a class="contact-icon" href="https://mail.google.com/mail/u/0/?hl=en#inbox" target="_blank" rel="noopener noreferrer" aria-label="Gmail" data-tooltip="Gmail">
+          <i data-lucide="mail"></i>
+        </a>
+        <a class="contact-icon" href="https://www.linkedin.com/in/strawmile-villanueva-1571373a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+      </div>
+
+      <button id="seeWorksBtn" class="see-works" type="button">
+        <span>SEE WORKS</span>
+        <i data-lucide="arrow-right"></i>
+      </button>
+    </section>
+  </main>
+
+  <div id="portfolioDashboard" class="dashboard" aria-hidden="true">
+    <aside id="sidebar" class="sidebar" aria-label="Portfolio navigation">
+      <button id="brandLogo" class="brand" type="button" aria-label="Toggle sidebar" data-tooltip="Menu">
+        <span>SV</span>
+      </button>
+
+      <nav class="nav-list">
+        <button class="nav-item active" type="button" data-category="graphic" aria-label="Graphic Designs" data-tooltip="Graphic Designs">
+          <i data-lucide="palette"></i>
+          <span class="nav-label">Graphic Designs</span>
+        </button>
+        <button class="nav-item" type="button" data-category="photography" aria-label="Photography" data-tooltip="Photography">
+          <i data-lucide="camera"></i>
+          <span class="nav-label">Photography</span>
+        </button>
+        <button class="nav-item" type="button" data-category="development" aria-label="Development" data-tooltip="Development">
+          <i data-lucide="code-2"></i>
+          <span class="nav-label">Development</span>
+        </button>
+        <button class="nav-item" type="button" data-category="about" aria-label="Experience and About" data-tooltip="Experience & About">
+          <i data-lucide="briefcase-business"></i>
+          <span class="nav-label">Experience &amp; About</span>
+        </button>
+      </nav>
+
+      <a class="sidebar-avatar" href="https://www.linkedin.com/in/strawmile-villanueva-1571373a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" data-tooltip="LinkedIn">SV</a>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div class="welcome">
+          <p>Welcome to my creative space</p>
+          <span>Explore my work, creativity, and technical journey.</span>
+        </div>
+        <div class="top-actions">
+          <label class="search-box" for="portfolioSearch">
+            <i data-lucide="search"></i>
+            <input id="portfolioSearch" type="search" placeholder="Search projects..." autocomplete="off">
+          </label>
+          <a class="profile-avatar" href="mailto:?subject=Portfolio%20Inquiry" aria-label="Contact Strawmile" data-tooltip="Contact">SV</a>
+        </div>
+      </header>
+
+      <div id="portfolioView" class="portfolio-view">
+        <div id="categoryHeading" class="category-heading">
+          <div>
+            <p id="categoryEyebrow">CURATED COLLECTION</p>
+            <h2 id="categoryTitle">Graphic Designs</h2>
+          </div>
+          <span id="projectCount" class="project-count">5 projects</span>
+        </div>
+        <div id="gallery" class="gallery" aria-live="polite"></div>
+      </div>
+
+      <section id="aboutView" class="about-view" aria-hidden="true"></section>
+    </section>
+  </div>
+
+  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <article class="modal-window">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Close preview">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-gallery-pane">
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="">
+          <button id="prevImage" class="image-nav prev" type="button" aria-label="Previous image"><i data-lucide="chevron-left"></i></button>
+          <button id="nextImage" class="image-nav next" type="button" aria-label="Next image"><i data-lucide="chevron-right"></i></button>
+          <div id="imageCounter" class="image-counter"></div>
+        </div>
+        <div id="modalThumbnails" class="modal-thumbnails" aria-label="Project image gallery"></div>
+      </div>
+      <div class="modal-content">
+        <p id="modalCategory" class="modal-category"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription" class="modal-description"></p>
+        <a id="modalWebsite" class="website-button" href="" target="_blank" rel="noopener noreferrer" hidden>
+          <span>VISIT WEBSITE</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <div class="modal-meta">
+          <div>
+            <h3>TOOLS &amp; TECHNOLOGIES</h3>
+            <p id="modalTools"></p>
+          </div>
+          <div>
+            <h3>PROJECT DETAILS</h3>
+            <p id="modalDetails"></p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
